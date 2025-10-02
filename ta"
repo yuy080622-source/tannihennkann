@@ -1,0 +1,8 @@
+user.name=yuy080622
+user.email=yu.y.080622@gmail.com
+core.repositoryformatversion=0
+core.filemode=true
+core.bare=false
+core.logallrefupdates=true
+remote.origin.url=https://github.com/yuy080622-source/tannihennkann.git
+remote.origin.fetch=+refs/heads/*:refs/remotes/origin/*
